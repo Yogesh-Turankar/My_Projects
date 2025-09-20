@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;ATM_Project&apos; to &apos;banking&apos;&#x0D;&#x0A;- Original project: &apos;Yogesh_Projects&apos;&#x0D;&#x0A;- Original element: &apos;Yogesh_Projects/src/ATM_Project&apos;&#x0D;&#x0A;- Renamed element: &apos;Yogesh_Projects/src/banking&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;ATM_Project&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;ATM_Project" name="banking" qualified="false" references="true" stamp="1637412984728" textual="false" version="1.0"/>
+</session>

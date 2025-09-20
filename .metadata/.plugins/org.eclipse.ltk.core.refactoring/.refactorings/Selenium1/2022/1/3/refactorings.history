@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;practice_Programs&apos; to &apos;important_Practice_Programs&apos;&#x0D;&#x0A;- Original project: &apos;Selenium&apos;&#x0D;&#x0A;- Original element: &apos;Selenium/src/practice_Programs&apos;&#x0D;&#x0A;- Renamed element: &apos;Selenium/src/important_Practice_Programs&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;practice_Programs&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;practice_Programs" name="important_Practice_Programs" qualified="false" references="true" stamp="1642153012202" textual="false" version="1.0"/>
+</session>

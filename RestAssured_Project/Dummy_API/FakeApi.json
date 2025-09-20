@@ -1,0 +1,74 @@
+{
+  "Users": [
+    {
+      "id": 1,
+      "name": "Mrs. Bilva Bhattacharya",
+      "email": "bilva_bhattacharya_mrs@will.org",
+      "gender": "female",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Ananta Bharadwaj",
+      "email": "ananta_bharadwaj@skiles.info",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Chidananda Abbott",
+      "email": "abbott_chidananda@labadie-mante.biz",
+      "gender": "female",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Suma Sharma",
+      "email": "sharma_suma@schuppe.com",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "Devangana Bhattacharya JD",
+      "email": "bhattacharya_devangana_jd@pfeffer.com",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "Aaryan Nayar",
+      "email": "aaryan_nayar@koelpin-barrows.com",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 7,
+      "name": "Bhagavaan Nehru",
+      "email": "bhagavaan_nehru@heaney-collins.net",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "Agniprava Ahluwalia PhD",
+      "email": "agniprava_phd_ahluwalia@rice.name",
+      "gender": "female",
+      "status": "inactive"
+    },
+    {
+      "id": 9,
+      "name": "Akshat Menon",
+      "email": "menon_akshat@von.info",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 10,
+      "name": "Bilva Deshpande MD",
+      "email": "bilva_md_deshpande@bergnaum.net",
+      "gender": "male",
+      "status": "active"
+    }
+  ]
+}

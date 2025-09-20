@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;selenium_demo.Pop_up&apos; to &apos;Pop_up_Window&apos;&#x0D;&#x0A;- Original project: &apos;Selenium&apos;&#x0D;&#x0A;- Original element: &apos;selenium_demo.Pop_up&apos;&#x0D;&#x0A;- Renamed element: &apos;selenium_demo.Pop_up_Window&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Pop_up&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;selenium_demo{Pop_up.java[Pop_up" matchStrategy="1" name="Pop_up_Window" qualified="false" references="true" similarDeclarations="false" stamp="1638957156188" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="19592" started-at="2022-01-10T22:41:03 IST" finished-at="2022-01-10T22:41:23 IST">
+    <groups>
+    </groups>
+    <test name="Test1" duration-ms="19592" started-at="2022-01-10T22:41:03 IST" finished-at="2022-01-10T22:41:23 IST">
+      <class name="com.Test.Verify_Login">
+        <test-method status="PASS" signature="bs()[pri:0, instance:com.Test.Verify_Login@6973b51b]" name="bs" is-config="true" duration-ms="1221" started-at="2022-01-10T22:41:02 IST" finished-at="2022-01-10T22:41:03 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bs -->
+        <test-method status="PASS" signature="LaunchBrowser(java.lang.String)[pri:0, instance:com.Test.Verify_Login@6973b51b]" name="LaunchBrowser" is-config="true" duration-ms="17676" started-at="2022-01-10T22:41:03 IST" finished-at="2022-01-10T22:41:21 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method status="PASS" signature="Verify_tc_001()[pri:0, instance:com.Test.Verify_Login@6973b51b]" name="Verify_tc_001" duration-ms="984" started-at="2022-01-10T22:41:21 IST" finished-at="2022-01-10T22:41:22 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_tc_001 -->
+        <test-method status="PASS" signature="TearDown()[pri:0, instance:com.Test.Verify_Login@6973b51b]" name="TearDown" is-config="true" duration-ms="877" started-at="2022-01-10T22:41:22 IST" finished-at="2022-01-10T22:41:23 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- com.Test.Verify_Login -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>

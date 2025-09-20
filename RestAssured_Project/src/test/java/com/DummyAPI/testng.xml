@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<listeners>
+<listener class-name="com.Utility.Listeners"/>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.DummyAPI.GetRequest"/>
+	  <class name="com.DummyAPI.PostRequest"/>
+	  <class name="com.DummyAPI.PutRequest"/>
+	  <class name="com.DummyAPI.DeleteRequest"/>
+	  <class name="com.DummyAPI.Schema_Validation"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,48 @@
+package practice;
+
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Cookie;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Demo {
+
+	public static void main(String[] args) throws IOException, Throwable {
+			
+		System.setProperty("webdriver.chrome.driver", "D:\\Selenium\\Web Driver\\chromedriver.exe");		
+		ChromeDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://www.facebook.com");
+			
+		driver.findElement(By.name("email")).sendKeys("8329080292"); 
+		driver.findElement(By.name("pass")).sendKeys("Sandip@123"); 
+		driver.findElement(By.name("submit")).click(); 
+		// Create a file to store Login Information 
+		File file = new File("Cookiefile.data"); 
+		try{ 
+		// Delete old file if already exists
+		file.delete(); 
+		file.createNewFile(); 
+		FileWriter file1 = new FileWriter(file); 
+		BufferedWriter Bwritecookie = new BufferedWriter(file1); //Getting the cookie information 
+		for(Cookie ck : driver.manage().getCookies()) { 
+			Bwritecookie.write((ck.getName()+";"+ck.getValue()+";"+ck.getDomain()+";"+ck.getPath()+";"+ck.getExpiry()+";"+ck.isSecure())); 
+		Bwritecookie.newLine(); 
+		} 
+		Bwritecookie.close(); 
+		file1.close(); 
+		}
+		catch(Exception ex) 
+		{ 
+		ex.printStackTrace(); 
+		}
+		
+		}
+		
+	}
+
+

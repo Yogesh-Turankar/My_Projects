@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;TestData.java&apos; to &apos;RestAssured_Project/src/main/java/com.Resource&apos;&#x0D;&#x0A;- Original project: &apos;OpenCart&apos;&#x0D;&#x0A;- Destination element: &apos;RestAssured_Project/src/main/java/com.Resource&apos;&#x0D;&#x0A;- Original element: &apos;com.Test.TestData.java&apos;" description="Copy compilation unit" destination="=RestAssured_Project/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.Resource" element1="/src\/test\/java=/test=/true=/=/optional=/true=/=/maven.pomderived=/true=/&lt;com.Test{TestData.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1652961613245" units="1" version="1.0"/>
+</session>

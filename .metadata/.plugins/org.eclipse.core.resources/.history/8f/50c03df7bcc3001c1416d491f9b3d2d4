@@ -1,0 +1,28 @@
+package com.Test;
+
+import org.testng.annotations.Test;
+
+import com.PageObject.TS_001_RegisterPOM;
+import com.Utility.BaseClass;
+import com.Utility.Library;
+
+public class TS_001_Register extends BaseClass {
+
+	TS_001_RegisterPOM reg;
+	
+	@Test
+	public void TC_001() {
+		reg = new TS_001_RegisterPOM(driver);
+		Library.custom_click(reg.getMyAccount(), "My Account");
+		Library.custom_click(reg.getRegister(), "Register");
+		
+		Library.custom_sendkeys(reg.getFirstName(), TestData.Firstname(), "First Name");
+		Library.custom_sendkeys(reg.getLastName(), TestData.Lastname(), "Last Name");
+		Library.custom_sendkeys(reg.getEmail(), TestData.Email(), "Email");
+		Library.custom_sendkeys(reg.getTelephone(), TestData.Mobile(), "Telephone");
+		Library.custom_sendkeys(reg.getPassword(), TestData.Password(), "Password");
+		Library.custom_sendkeys(reg.getConfirmPassword(), TestData.Password(), "Confirm Password");
+		Library.custom_click(reg.getAgreePolicy(), "Agree Policy");
+		Library.custom_click(reg.getBtn_continue(), "Continue");
+	}
+}

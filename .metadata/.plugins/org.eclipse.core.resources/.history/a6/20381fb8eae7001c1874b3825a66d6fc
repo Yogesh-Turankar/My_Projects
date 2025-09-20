@@ -1,0 +1,27 @@
+package com.Test;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Test {
+
+	public static void main(String[] args) {
+		
+		WebDriverManager.chromedriver().setup();
+		WebDriver driver = new ChromeDriver();
+		
+		driver.get("https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_rangeslider");
+		
+		driver.switchTo().frame("iframeResult");
+		
+		WebElement slider = driver.findElement(By.id("myRange"));
+		
+		slider.sendKeys("30");
+
+	}
+
+}

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="org.eclipse.egit.ui.internal.clone.GitSelectWizardPageWizardSel" value="2"/>
+	<item key="GitSelectRepositoryPage.lastRepository" value="C:\Users\Yogesh\eclipse-workspace\DemoV1\.git"/>
+	<list key="RepositorySelectionPage.UsedUris">
+		<item value="https://github.com/osandadeshan/rest-assured-demo.git"/>
+		<item value="https://github.com/TurankarYogesh/DemoV1.git"/>
+		<item value="https://github.com/TurankarYogesh/OrangeHRMDemo.git"/>
+		<item value="https://github.com/PayalNileshKapse/ABCD.git"/>
+		<item value="git://github.com/PayalNileshKapse/ABCD/invitations"/>
+		<item value="https://github.com/PayalNileshKapse/ABCD/invitations"/>
+	</list>
+	<list key="EGit.KnownHosts">
+		<item value="git.eclipse.org"/>
+		<item value="bitbucket.org"/>
+		<item value="github.com"/>
+	</list>
+	<list key="CommitDialog.authorValues">
+		<item value="YogeshTurankar &lt;yrt3310@hotmail.com&gt;"/>
+		<item value="TurankarYogesh &lt;yrt3310@gmail.com&gt;"/>
+		<item value="TurankarYogesh&lt;yrt3310@gmail.com&gt;"/>
+	</list>
+	<list key="CommitDialog.committerValues">
+		<item value="YogeshTurankar &lt;yrt3310@hotmail.com&gt;"/>
+		<item value="TurankarYogesh &lt;yrt3310@gmail.com&gt;"/>
+		<item value="TurankarYogesh&lt;yrt3310@gmail.com&gt;"/>
+	</list>
+	<section name="GitCommitSearchPage">
+		<item key="HISTORY_SIZE" value="0"/>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.pull.PullResultDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="746"/>
+		<item key="DIALOG_Y_ORIGIN" value="337"/>
+		<item key="DIALOG_WIDTH" value="437"/>
+		<item key="DIALOG_HEIGHT" value="371"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="CommitSelectionDialogSection">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History/&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_WIDTH" value="600"/>
+			<item key="DIALOG_X_ORIGIN" value="671"/>
+			<item key="DIALOG_Y_ORIGIN" value="188"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="GitImportWizard">
+		<item key="GitProjectsImportPage.STORE_NESTED_PROJECTS" value="true"/>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.staging.StagingView">
+		<item key="HORIZONTAL_SASH_FORM_WEIGHT" value="500,500"/>
+		<item key="STAGING_SASH_FORM_WEIGHT" value="500,500"/>
+		<item key="sortItemState" value="false"/>
+		<item key="MAIN_SASH_FORM_ORIENTATION_VERTICAL" value="false"/>
+	</section>
+	<section name="GitCommitMessageComponent">
+		<list key="C:\Users\Yogesh\git\DemoV1\.git">
+			<item value="true"/>
+			<item value="YogeshTurankar &lt;yrt3310@hotmail.com&gt;"/>
+			<item value="Revert &quot;First Commit&quot;&#x0D;&#x0A;&#x0D;&#x0A;This reverts commit bdf98441c43942c98bcab6447e7b45480b6a4b51.&#x0D;&#x0A;"/>
+			<item value="YogeshTurankar &lt;yrt3310@hotmail.com&gt;"/>
+			<item value="adad9025560271f17b64cf26219e485fdc831d34"/>
+			<item value="0"/>
+			<item value="false"/>
+		</list>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.push.PushResultDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="534"/>
+		<item key="DIALOG_Y_ORIGIN" value="186"/>
+		<item key="DIALOG_WIDTH" value="875"/>
+		<item key="DIALOG_HEIGHT" value="503"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		<list key="sashWeights">
+			<item value="600"/>
+			<item value="400"/>
+		</list>
+	</section>
+</section>

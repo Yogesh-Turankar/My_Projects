@@ -1,0 +1,137 @@
+package com.Test;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import com.Utility.BaseClass;
+
+public class Shop extends BaseClass {
+	
+@Test
+public void TC_001() {
+	driver.findElement(By.xpath("//a[text()='Shop']")).click();
+	Actions ac = new Actions(driver);
+	WebElement drag = driver.findElement(By.xpath("//span[@class='ui-slider-handle ui-state-default ui-corner-all'][2]"));
+	
+	while(true) {
+		ac.dragAndDropBy(drag, -1, 0).build().perform();
+		String price1 = driver.findElement(By.xpath("//span[@class='to']")).getText();
+		String price2 = price1.replaceAll("\\W", "");
+		int price = Integer.parseInt(price2);
+		if(price==450) {
+			driver.findElement(By.xpath("//button[@class='button']")).click();
+			break;
+		}
+	}
+	
+	List<WebElement> price1 = driver.findElements(By.xpath("//span[@class='price']/span[@class='woocommerce-Price-amount amount']"));
+	for(WebElement price2:price1 ) {
+		String price3 = price2.getText();
+		String price4 = price3.substring(1);
+		double price = Double.parseDouble(price4);
+		
+		if(price<=450) {
+			Assert.assertTrue(true);
+		}else {
+			Assert.assertTrue(false);
+		}
+	}
+	
+	List<WebElement> price2 = driver.findElements(By.xpath("//span[@class='price']//ins"));
+	
+	for(WebElement price3:price2) {
+		String price4 = price3.getText();
+		String price5 = price4.substring(1);
+		double price = Double.parseDouble(price5);
+		
+		if(price<=450) {
+			Assert.assertTrue(true);
+		}else {
+			Assert.assertTrue(false);
+		}
+	}
+}
+
+@Test
+public void TC_002() {
+	driver.findElement(By.xpath("//a[text()='Shop']")).click();
+	List<WebElement> list = driver.findElements(By.xpath("//ul[@class='products masonry-done']//li"));
+	ArrayList<String> list1 = new ArrayList<String>();
+	
+	for(int i=0;i<list.size();i++) {
+		list1.add(list.get(i).getAttribute("class"));
+	}
+	
+	for(int i=0;i<list1.size();i++) {
+		String heading1= driver.findElement(By.xpath("//li[@class='"+list1.get(i)+"']//h3")).getText();
+		driver.findElement(By.xpath("//li[@class='"+list1.get(i)+"']//img")).click();
+		String name2 = driver.findElement(By.xpath("//h1")).getText();System.out.println(name2);
+		
+		if(heading1.equals(name2)) {
+			Assert.assertTrue(true);
+		}else {
+			Assert.assertTrue(false);
+		}
+		driver.navigate().back();
+		
+	}
+}
+
+@Test
+public void TC_003() {
+	driver.findElement(By.xpath("//a[text()='Shop']")).click();
+	driver.findElement(By.xpath("//li//a[contains(text(),'JavaScript')]")).click();
+	ArrayList<WebElement> list = new ArrayList<WebElement>(driver.findElements(By.xpath("//h3")));
+	
+	for(WebElement element:list) {
+		String name = element.getText();
+		if(name.contains("JavaScript") || name.contains("JS")) {
+			Assert.assertTrue(true);
+		}else {
+			Assert.assertTrue(false);
+		}
+	}
+}
+
+@Test
+public void TC_004() {
+	driver.findElement(By.xpath("//a[text()='Shop']")).click();
+	WebElement drpdown = driver.findElement(By.xpath("//select[@name='orderby']"));
+	Select s = new Select(drpdown);
+	
+	s.selectByValue("popularity");
+	ArrayList<WebElement> list = new ArrayList<WebElement>(driver.findElements(By.xpath("//h3")));
+	
+		String name = list.get(0).getText();
+		if(name.equals("Selenium Ruby")) {
+			Assert.assertTrue(true);
+		}else {
+			Assert.assertTrue(false);
+		}
+	
+}
+
+@Test
+public void TC_005() {
+	driver.findElement(By.xpath("//a[text()='Shop']")).click();
+	WebElement sortby=driver.findElement(By.name("orderby"));
+	Select sc = new Select(sortby);	
+	sc.selectByVisibleText("Sort by newness");
+	
+List<WebElement> books = driver.findElements(By.xpath("//a[@class='woocommerce-LoopProduct-link']//h3"));
+List<String> bookName=new ArrayList<String>();
+
+for(WebElement e:books) {
+	bookName.add(e.getText());
+}
+System.out.println(bookName);
+}
+
+}
